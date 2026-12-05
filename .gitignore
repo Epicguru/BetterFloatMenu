@@ -347,3 +347,6 @@ healthchecksdb
 
 # Backup folder for Package Reference Convert tool in Visual Studio 2017
 MigrationBackup/
+# RimWorld 1.7 generated asset packs
+Assets.zip
+Assets.zip.*
